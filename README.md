@@ -1,0 +1,2 @@
+# AssistIQ
+Genai project
